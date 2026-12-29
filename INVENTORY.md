@@ -8,6 +8,31 @@
 
 ---
 
+## Phase 5 — Density Matrix + Per-Step Dephasing
+
+**Status:** CLOSED (Test A PASS, Test B — order not stable)
+**Frozen:** 2026-12-29
+**Protocol:** `phase5/Phase5_preregistration.md`
+**Code:** `phase5/main.py` (417 lines) + `phase5/test_phase5.py` (108 lines)
+**Runner:** `python3 phase5/test_phase5.py` (not pytest)
+
+### Test A — Density Matrix vs Monte Carlo
+
+**15/15 PASS.** |alpha_DM - alpha_MC| <= 0.0116 (threshold: 0.02). Same classification.
+**Conclusion:** Monte Carlo (Phase 3) is confirmed accurate.
+
+### Test B — Per-step dephasing
+
+**Order NOT stable.** `U_pal` is the lowest at every gamma. `U_H4` > `U_nonpal` at gamma = 0.05, 0.1, 0.2, 0.3. At gamma = 0.5, all three collapse to 0.5167.
+
+### Correction to Phase 3
+
+- **Still true:** `U_pal` is the most fragile protocol under dephasing.
+- **No longer claimed:** the three-way order `U_pal < U_H4 < U_nonpal` is stable; `U_nonpal` resists dephasing.
+- **Why:** conditional on the per-block application of dephasing.
+
+---
+
 ## Phases
 
 | Phase | Status | Key result |

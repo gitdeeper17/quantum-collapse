@@ -6,6 +6,39 @@ Versioning: semantic (0.x.y during draft).
 
 ---
 
+## [0.7.0-rc1] — 2026-12-29 — Phase 5 (Density Matrix + Per-Step Dephasing)
+
+### Added
+- `phase5/Phase5_preregistration.md` — frozen protocol
+- `phase5/main.py` — Density Matrix + per-step dephasing implementation (417 lines)
+- `phase5/test_phase5.py` — runner (not pytest; run with `python3 phase5/test_phase5.py`)
+- `phase5/__init__.py` — package marker
+
+### Test A — Density Matrix vs Monte Carlo: **15/15 PASS**
+- |alpha_DM - alpha_MC| <= 0.0116 in every cell (threshold: 0.02)
+- Same classification in every cell
+- **Conclusion:** Monte Carlo (Phase 3) is confirmed accurate.
+
+### Test B — Per-step dephasing: **order NOT stable**
+- `U_pal` remains the most fragile at every gamma in [0.05, 0.5] (both per-block and per-step)
+- `U_H4` > `U_nonpal` at gamma = 0.05, 0.1, 0.2, 0.3 (opposite to the claimed order)
+- At gamma = 0.5, all three protocols collapse to 0.5167 (analytic check: p_step = 0.5 kills coherence)
+- **Conclusion:** the three-way order `U_pal < U_H4 < U_nonpal` is **not** stable.
+- **Correction to Phase 3:** `U_nonpal` resistance was specific to the per-block variant, not a protocol property.
+
+### Correction to Phase 3 (recorded in the frozen protocol)
+- **Still true:** `U_pal` is the most fragile protocol under dephasing, in every variant.
+- **No longer claimed:** the three-way order `U_pal < U_H4 < U_nonpal` is stable; `U_nonpal` resists dephasing.
+- **Why:** both are conditional on the per-block application of dephasing.
+- **Not a failure:** the frozen judgment rules treat this as information about the validity of the Phase 3 claim.
+
+### Not changed
+- Phases 1, 2, 3: fully frozen. No modification to results, files, or conclusions.
+- `paper/QuantumCollapse_Paper.pdf` — not modified.
+- Zenodo / Figshare / OSF / AsPredicted / PyPI — not modified.
+
+---
+
 ## [0.6.1] — 2026-12-29 — PyPI upload
 
 ### Changed
