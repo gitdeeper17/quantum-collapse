@@ -781,14 +781,9 @@ If you use quantum-collapse in your research, please cite:
 
 ## Author
 
-**Samir Baladi**, author and coordinating editor
-
-| | |
-|---|---|
-| Affiliation | Ronin Institute / Rite of Renaissance |
-| Email | gitdeeper@gmail.com |
-| ORCID | [0009-0003-8903-0029](https://orcid.org/0009-0003-8903-0029) |
-| GitHub | [gitdeeper17](https://github.com/gitdeeper17) |
+<p align="center">
+  <img src="docs/figures/author.png" alt="Samir Baladi" width="480" />
+</p>
 
 ## License
 
