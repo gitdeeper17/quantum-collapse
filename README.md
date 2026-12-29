@@ -30,12 +30,13 @@
 ---
 
 > [!IMPORTANT]
-> **Status (v0.6.1): Phase 1, Phase 2 and Phase 3 are closed; Phase 4 (paper) is complete.**
+> **Status (v0.7.0): Phase 1, Phase 2, Phase 3 and Phase 5 are closed; Phase 4 (paper) is complete.**
 >
 > - **Phase 1** (baseline): three tests, probability conservation (T0), classical walk (T1) and Hadamard walk (T2). All pass. `α_H = 1.0144`.
 > - **Phase 2** (symmetry breaking): three block protocols (`U_H4`, `U_pal`, `U_nonpal`) on 25 blocks. All three are classified QUANTUM: `α_H4 = 1.0144`, `α_pal = 0.9527`, `α_nonpal = 1.0069`. Reordering alone does **not** collapse the walk.
 > - **Phase 3** (dephasing): Monte Carlo phase flips at rate `γ` per block, `N = 200` trajectories, 3 seeds, `γ ∈ {0, 0.05, 0.1, 0.2, 0.3, 0.5}`. `U_pal` reaches CLASSICAL at `γ = 0.3` (`α = 0.5126 ± 0.0061`); `U_H4` and `U_nonpal` remain TRANSITIONAL.
 > - **Phase 4** (paper): [`paper/QuantumCollapse_Paper.pdf`](paper/QuantumCollapse_Paper.pdf), 33 pages, 16 figures, 25 references.
+> - **Phase 5** (density matrix + per-step dephasing): independent phase; Test A 15/15 PASS; Test B order not stable. See [records/phase5_results.md](records/phase5_results.md).
 >
 > **Scientific result of Phase 2: strong negative.** Reordering alone (palindromic to non-palindromic) does not collapse the walk. All three protocols stay QUANTUM.
 >
