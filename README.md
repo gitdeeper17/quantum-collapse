@@ -53,6 +53,7 @@
 - [Phase 1: Baseline](#phase-1-baseline)
 - [Phase 2: Symmetry breaking](#phase-2-symmetry-breaking)
 - [Phase 3: Dephasing](#phase-3-dephasing)
+- [Phase 5: Density Matrix + Per-Step Dephasing](#phase-5-density-matrix)
 - [Derived analyses and consistency checks](#derived-analyses-and-consistency-checks)
 - [Evidentiary discipline](#evidentiary-discipline)
 - [Scope](#scope)
@@ -125,6 +126,7 @@ It uses a **two-part verdict** (Part A: no dephasing; Part B: with dephasing), a
 | **v0.4** | Phase 3 dephasing and sensitivity (`N ∈ {200, 500, 1000}`) | Previous | n/a |
 | **v0.5** | Derived analyses and appendices (`paper/md/s7.md`, `paper/md/appendix_a.md`) | Previous | n/a |
 | **v0.6.1** | **Final paper PDF**: `paper/QuantumCollapse_Paper.pdf` (33 pages, 16 figures, 25 refs) | **Current** | [10.5281/zenodo.25736294](https://doi.org/10.5281/zenodo.25736294) |
+| **v0.7.0-rc1** | **Phase 5**: density matrix + per-step dephasing (Test A 15/15 PASS, Test B order not stable) | **Local** | n/a |
 
 ---
 
@@ -217,6 +219,30 @@ It uses a **two-part verdict** (Part A: no dephasing; Part B: with dephasing), a
 | O5 | An independent re-implementation reproduces the Phase 1 and Phase 2 scalars exactly | `paper/md/s7.md` |
 
 **Mandatory check:** `γ = 0` restores the Phase 2 numbers exactly (`α_H4 = 1.0144`, `α_pal = 0.9527`, `α_nonpal = 1.0069`).
+
+---
+
+---
+
+<a id="phase-5-density-matrix"></a>
+
+## Phase 5: Density Matrix + Per-Step Dephasing
+
+**Status:** closed (Test A PASS; Test B — order not stable). **Frozen:** 2026-12-29. **Protocol:** [`phase5/Phase5_preregistration.md`](phase5/Phase5_preregistration.md). **Runner:** `python3 phase5/test_phase5.py` (not pytest; the script prints PASS/FAIL and exits 1 if any check fails). **Results:** [`records/phase5_results.md`](records/phase5_results.md).
+
+**Design:** an independent Phase 5 with its own frozen protocol. Phases 1–3 remain frozen; no modification to their results, files, or conclusions.
+
+**Test A — Density Matrix vs Monte Carlo (per block):** 15 / 15 PASS. `|alpha_DM - alpha_MC| <= 0.0116` in every cell (threshold `0.02`); same classification in every cell. **Conclusion:** Monte Carlo (Phase 3) is confirmed accurate.
+
+**Test B — Per-step dephasing:** the three-way order `U_pal < U_H4 < U_nonpal` is **not** stable.
+
+- `U_pal` remains the lowest at every gamma in `[0.05, 0.5]`, in both per-block and per-step variants.
+- `U_H4` > `U_nonpal` at gamma = 0.05, 0.1, 0.2, 0.3 (opposite to the claimed order).
+- At gamma = 0.5, all three protocols collapse to `0.5167` (analytic check: `p_step = 0.5` kills coherence).
+
+**Correction to Phase 3:** `U_nonpal` resistance was specific to the per-block variant, not a protocol property. The v0.6 paper is not modified; Phase 5 has its own record.
+
+**Frozen gamma definition:** `p_step = (1 - (1 - 2*gamma_block)^(1/4)) / 2`. Using `p_step = gamma_block` directly is forbidden.
 
 ---
 
@@ -324,6 +350,7 @@ It uses a **two-part verdict** (Part A: no dephasing; Part B: with dephasing), a
 | **Phase 2** | 3 block protocols | ✅ **QUANTUM** (all three) |
 | **Phase 3** | 3 block protocols × 6 `γ` | ✅ **CLASSICAL** for `U_pal` at `γ = 0.3` |
 | **Phase 4** | Paper | ✅ **COMPLETE** |
+| **Phase 5** | Density Matrix + per-step dephasing | ✅ **CLOSED** (Test A PASS; Test B order not stable) |
 
 **Phase 2 collapse rate: 0 / 3 (0%).** Reordering alone does **not** collapse the walk. This is a scientific verdict, not a software defect.
 
