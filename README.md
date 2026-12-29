@@ -803,6 +803,5 @@ If you use quantum-collapse in your research, please cite:
 
 © 2026 Samir Baladi · Ronin Institute / Rite of Renaissance
 
-DOI: 10.5281/zenodo.25736294 · Figshare: 10.6084/m9.figshare.35509600 · OSF: 10.17605/OSF.IO/VG2XD · AsPredicted: 334398 · PyPI: quantum-collapse · ORCID: 0009-0003-8903-0029
 
 </div>
