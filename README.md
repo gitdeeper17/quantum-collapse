@@ -782,7 +782,7 @@ If you use quantum-collapse in your research, please cite:
 ## Author
 
 <p align="center">
-  <img src="docs/figures/author.png" alt="Samir Baladi" width="480" />
+  <img src="https://raw.githubusercontent.com/gitdeeper17/quantum-collapse/main/docs/figures/author.png" alt="Samir Baladi" width="480" />
 </p>
 
 ## License

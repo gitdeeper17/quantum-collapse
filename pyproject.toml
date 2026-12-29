@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantum-collapse"
+version = "0.6.0"
+description = "Numerical audit of symmetry breaking and dephasing in 1D discrete-time quantum walks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Samir Baladi", email = "gitdeeper@gmail.com"}
+]
+keywords = [
+    "quantum walk",
+    "discrete-time quantum walk",
+    "symmetry breaking",
+    "palindromic ordering",
+    "dephasing",
+    "Monte Carlo trajectories",
+    "ballistic-to-classical crossover",
+    "one-dimensional lattice"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Mathematics"
+]
+
+[project.urls]
+Homepage = "https://gitdeeper17.github.io/quantum-collapse/"
+Repository = "https://github.com/gitdeeper17/quantum-collapse"
+Documentation = "https://github.com/gitdeeper17/quantum-collapse#readme"
+Paper = "https://doi.org/10.5281/zenodo.25736294"
+Zenodo = "https://doi.org/10.5281/zenodo.25736294"
+Figshare = "https://doi.org/10.6084/m9.figshare.35509600"
+OSF = "https://doi.org/10.17605/OSF.IO/VG2XD"
+AsPredicted = "https://aspredicted.org/hh8zm9.pdf"
+PyPI = "https://pypi.org/project/quantum-collapse/"
+
+[project.optional-dependencies]
+test = ["pytest>=8.2.2"]
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["quantum_collapse*", "tests*"]
