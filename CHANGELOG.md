@@ -6,7 +6,7 @@ Versioning: semantic (0.x.y during draft).
 
 ---
 
-## [0.7.0-rc1] — 2026-12-29 — Phase 5 (Density Matrix + Per-Step Dephasing)
+## [0.7.0] — 2026-12-29 — Phase 5 (Density Matrix + Per-Step Dephasing)
 
 ### Added
 - `phase5/Phase5_preregistration.md` — frozen protocol

@@ -6,7 +6,7 @@
 
 *A standalone numerical audit of symmetry-breaking effects in discrete-time quantum walks, with frozen protocols, hash-verified artifacts and two-part (Part A / Part B) verdict classification.*
 
-[![Version](https://img.shields.io/badge/Version-v0.6.1.1%20(final%20paper)-brightgreen)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/Version-v0.7.0-brightgreen)](CHANGELOG.md)
 [![Status](https://img.shields.io/badge/Status-Phase%201%20%2B%20Phase%202%20%2B%20Phase%203%20closed-brightgreen)](PROJECT.md)
 [![Paper](https://img.shields.io/badge/paper-33%20pages%20%C2%B7%2016%20figures%20%C2%B7%2025%20refs-red)](paper/QuantumCollapse_Paper.pdf)
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25736294-brightgreen)](https://doi.org/10.5281/zenodo.25736294)
@@ -125,8 +125,8 @@ It uses a **two-part verdict** (Part A: no dephasing; Part B: with dephasing), a
 | **v0.3** | Phase 2 symmetry breaking | Previous | n/a |
 | **v0.4** | Phase 3 dephasing and sensitivity (`N ∈ {200, 500, 1000}`) | Previous | n/a |
 | **v0.5** | Derived analyses and appendices (`paper/md/s7.md`, `paper/md/appendix_a.md`) | Previous | n/a |
-| **v0.6.1** | **Final paper PDF**: `paper/QuantumCollapse_Paper.pdf` (33 pages, 16 figures, 25 refs) | **Current** | [10.5281/zenodo.25736294](https://doi.org/10.5281/zenodo.25736294) |
-| **v0.7.0-rc1** | **Phase 5**: density matrix + per-step dephasing (Test A 15/15 PASS, Test B order not stable) | **Local** | n/a |
+| **v0.6.1** | **Final paper PDF** (v0.6) — external author image, PyPI citation, OSF link | **Previous** | [10.5281/zenodo.25736294](https://doi.org/10.5281/zenodo.25736294) |
+| **v0.7.0** | **Phase 5**: density matrix + per-step dephasing (Test A 15/15 PASS, Test B order not stable) | **Current** | **TBD (new DOI)** |
 
 ---
 
