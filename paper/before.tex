@@ -1,0 +1,29 @@
+\thispagestyle{fancy}
+\begin{center}
+{\color{navy}\rule{\linewidth}{1.2pt}}\\[10pt]
+{\LARGE\bfseries\color{navy} When Does Symmetry Breaking Collapse a Quantum Walk? Palindromic Ordering, Dephasing, and the Ballistic-to-Classical Crossover in a One-Dimensional Discrete-Time Walk\par}
+\vspace{6pt}{\color{navy}\rule{\linewidth}{0.5pt}}\\[8pt]
+{\small\textsc{Numerical Study Report --- Preprint (quant-ph)}}\\[12pt]
+{\Large\textbf{Samir Baladi}}\\[3pt]
+Principal Investigator, Lead Developer\\
+Interdisciplinary AI Researcher\\
+Ronin Institute / Rite of Renaissance\\
+Email: gitdeeper@gmail.com\\
+ORCID: 0009-0003-8903-0029\\[10pt]
+\begin{tabular}{rl}
+\textbf{DOI:} & \href{https://doi.org/10.5281/zenodo.25736294}{10.5281/zenodo.25736294}\\
+\textbf{Project:} & quantum-collapse\\
+\textbf{License:} & CC BY 4.0\\
+\textbf{Date:} & 29 December 2026\\
+\end{tabular}
+\end{center}
+\vspace{4pt}
+\begin{center}\textbf{Abstract}\end{center}
+\begin{quote}\small\noindent
+We study a one-dimensional discrete-time quantum walk with a two-state coin under three four-step block protocols: a Hadamard-only block $U_{H4}=U_1^4$, a palindromic block $U_{\mathrm{pal}}=U_1U_2U_2U_1$, and a non-palindromic reordering $U_{\mathrm{nonpal}}=U_1U_2U_1U_2$, where $U_1=S\cdot H$ and $U_2=S\cdot(H\cdot Z)$. The question is whether breaking the palindromic ordering, or adding dephasing, moves the position spread $\sigma(t)\sim t^{\alpha}$ from the ballistic regime ($\alpha\approx1$) to the classical one ($\alpha\approx0.5$). Classification thresholds were fixed before any run. Phase 1 passes three baseline tests (probability conservation, classical $\alpha=0.5$, Hadamard $\alpha=1.0144$). In Phase 2 (no dephasing) all three protocols are classified QUANTUM, with $\alpha_{H4}=1.0144$, $\alpha_{\mathrm{pal}}=0.9527$ and $\alpha_{\mathrm{nonpal}}=1.0069$, so reordering alone does not collapse the walk. In Phase 3, a random coin phase flip $Z$ applied after each block with probability $\gamma$ makes $U_{\mathrm{pal}}$ the most fragile: it reaches the classical band at $\gamma=0.3$ ($\alpha=0.5126\pm0.0061$ over three seeds with $N=200$ trajectories; $0.5175\pm0.0114$ at $N=1000$), while $U_{H4}$ and $U_{\mathrm{nonpal}}$ remain transitional. The collapse is gradual, and the amplitude $v=\sigma(100)/100$ separates protocols that the exponent alone does not. We add an independent re-implementation that reproduces the Phase 1 and Phase 2 scalars exactly and the Phase 3 cells within 0.02, and we report derived checks that qualify the headline: the Phase 2 exponent of $U_{\mathrm{pal}}$ depends on the fit window (0.86 to 0.997), the stated ordering fails at $\gamma=0.05$, two confidence-interval conventions are mixed, and the collapsed $U_{\mathrm{pal}}$ has spread below the classical value. No theoretical explanation of the differential fragility is proposed.
+\end{quote}
+\vspace{2pt}\noindent\small\textbf{Keywords:} discrete-time quantum walk; symmetry breaking; palindromic ordering; dephasing; Monte Carlo trajectories; ballistic-to-classical crossover; one-dimensional lattice.
+\normalsize
+\newpage
+\begingroup\footnotesize\setstretch{1.0}\tableofcontents\endgroup
+\newpage

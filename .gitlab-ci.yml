@@ -1,0 +1,15 @@
+# quantum-collapse — CI
+# Runs Phase 1 and Phase 2 tests. No external dependencies.
+
+stages:
+  - test
+
+test:
+  stage: test
+  image: python:3.13-slim
+  script:
+    - python3 main.py
+    - python3 -m tests.test_baseline
+    - python3 -m tests.test_swap
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"
