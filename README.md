@@ -6,7 +6,7 @@
 
 *A standalone numerical audit of symmetry-breaking effects in discrete-time quantum walks, with frozen protocols, hash-verified artifacts and two-part (Part A / Part B) verdict classification.*
 
-[![Version](https://img.shields.io/badge/Version-v0.6%20(final%20paper)-brightgreen)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/Version-v0.6.1.1%20(final%20paper)-brightgreen)](CHANGELOG.md)
 [![Status](https://img.shields.io/badge/Status-Phase%201%20%2B%20Phase%202%20%2B%20Phase%203%20closed-brightgreen)](PROJECT.md)
 [![Paper](https://img.shields.io/badge/paper-33%20pages%20%C2%B7%2016%20figures%20%C2%B7%2025%20refs-red)](paper/QuantumCollapse_Paper.pdf)
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25736294-brightgreen)](https://doi.org/10.5281/zenodo.25736294)
@@ -30,7 +30,7 @@
 ---
 
 > [!IMPORTANT]
-> **Status (v0.6): Phase 1, Phase 2 and Phase 3 are closed; Phase 4 (paper) is complete.**
+> **Status (v0.6.1): Phase 1, Phase 2 and Phase 3 are closed; Phase 4 (paper) is complete.**
 >
 > - **Phase 1** (baseline): three tests, probability conservation (T0), classical walk (T1) and Hadamard walk (T2). All pass. `α_H = 1.0144`.
 > - **Phase 2** (symmetry breaking): three block protocols (`U_H4`, `U_pal`, `U_nonpal`) on 25 blocks. All three are classified QUANTUM: `α_H4 = 1.0144`, `α_pal = 0.9527`, `α_nonpal = 1.0069`. Reordering alone does **not** collapse the walk.
@@ -124,7 +124,7 @@ It uses a **two-part verdict** (Part A: no dephasing; Part B: with dephasing), a
 | **v0.3** | Phase 2 symmetry breaking | Previous | n/a |
 | **v0.4** | Phase 3 dephasing and sensitivity (`N ∈ {200, 500, 1000}`) | Previous | n/a |
 | **v0.5** | Derived analyses and appendices (`paper/md/s7.md`, `paper/md/appendix_a.md`) | Previous | n/a |
-| **v0.6** | **Final paper PDF**: `paper/QuantumCollapse_Paper.pdf` (33 pages, 16 figures, 25 refs) | **Current** | [10.5281/zenodo.25736294](https://doi.org/10.5281/zenodo.25736294) |
+| **v0.6.1** | **Final paper PDF**: `paper/QuantumCollapse_Paper.pdf` (33 pages, 16 figures, 25 refs) | **Current** | [10.5281/zenodo.25736294](https://doi.org/10.5281/zenodo.25736294) |
 
 ---
 
@@ -619,7 +619,7 @@ The Phase 3 pipeline units are listed in the [Phase 3](#phase-3-dephasing) secti
 quantum-collapse/
 ├── README.md                              # this file
 ├── PROJECT.md                             # full project charter
-├── CHANGELOG.md                           # version history (v0.6 current)
+├── CHANGELOG.md                           # version history (v0.6.1 current)
 ├── INVENTORY.md                           # artifact inventory
 ├── OSF_REGISTRATION.md                    # pre-registration
 ├── CITATION.cff                           # CFF 1.2.0
@@ -726,7 +726,7 @@ quantum-collapse/
 
 If you use quantum-collapse in your research, please cite:
 
-**APA (current release, v0.6)**
+**APA (current release, v0.6.1)**
 
 > Baladi, S. (2026). *When Does Symmetry Breaking Collapse a Quantum Walk? Palindromic Ordering, Dephasing, and the Ballistic-to-Classical Crossover in a One-Dimensional Discrete-Time Walk* [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25736294
 
@@ -794,7 +794,7 @@ If you use quantum-collapse in your research, please cite:
 
 <div align="center">
 
-**quantum-collapse** · v0.6 · final paper PDF
+**quantum-collapse** · v0.6.1 · final paper PDF
 
 © 2026 Samir Baladi · Ronin Institute / Rite of Renaissance
 

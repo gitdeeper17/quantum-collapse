@@ -6,6 +6,48 @@ Versioning: semantic (0.x.y during draft).
 
 ---
 
+## [0.6.1] — 2026-12-29 — PyPI upload
+
+### Changed
+- README.md: external author image URL (raw.githubusercontent.com)
+- README.md: PyPI citation added
+- README.md: OSF registration link added
+- README.md: author section replaced with image only
+- pyproject.toml: version bumped to 0.6.1
+- CITATION.cff: version bumped to 0.6.1
+- upload_quantum_collapse.py: version bumped to 0.6.1
+
+### Published
+- PyPI: https://pypi.org/project/quantum-collapse/0.6.1/
+- Zenodo: https://doi.org/10.5281/zenodo.25736294
+- Figshare: https://doi.org/10.6084/m9.figshare.35509600
+- OSF: https://doi.org/10.17605/OSF.IO/VG2XD
+- AsPredicted: https://aspredicted.org/hh8zm9.pdf (#334398)
+
+---
+
+## [0.6] — 2026-12-29 — Final paper PDF
+
+### Added
+- paper/QuantumCollapse_Paper.pdf — 33 pages, 16 figures, 25 references
+- paper/md/ — 12 sections + appendix
+- docs/figures/ — 16 figures (F01–F16) + author.png
+
+### Published
+- Zenodo: https://doi.org/10.5281/zenodo.25736294
+- Figshare: https://doi.org/10.6084/m9.figshare.35509600
+
+---
+
+## [0.5] — 2026-12-29 — Derived analyses
+
+### Added
+- paper/md/s7.md — Derived Analyses and Consistency Checks
+- paper/md/appendix_a.md — Symbols
+- Derived checks: independent re-implementation, fit-window sensitivity, band structure
+
+---
+
 ## [0.4] — 2026-12-29 — Phase 3 γ-sweep complete
 
 ### Added
